@@ -5,4 +5,4 @@ packages:
   - name: helmfile/helmfile@v1.9.0
   - name: helm/helm@v4.3.3
   - name: kubernetes-sigs/kind@v0.33.0
-  - name: kubernetes/kubectl@v1.37.4
+  - name: kubernetes/kubectl@v1.38.0
