@@ -8,4 +8,4 @@ jobs:
     runs-on: ubuntu-slim
     timeout-minutes: 15
     steps:
-      - uses: int128/wait-for-workflows-action@759e64d7d1638c9c36e9ab9d57f625e14cfae027 # v1.113.0
+      - uses: int128/wait-for-workflows-action@e3d231ad6e2451f31d1f39a77966f4d60ba0d825 # v1.115.0
